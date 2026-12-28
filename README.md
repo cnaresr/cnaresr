@@ -1,8 +1,16 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40" alt="Waving hand" />
+  <img src="assets/header-neon-reference.svg" width="100%" alt="Banner neon ungu dan cyan untuk Cezar Nareswara Respati, mahasiswa teknik komputer" />
+</div>
 
-<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40px" />
+<div align="center">
 
-# Hey, I'm Cezar Nareswara Respati! 🎉
+### Cezar Nareswara Respati <sub>@cnaresr</sub>
+**Computer Engineering Student · Lifelong Learner**
+
+I'm a computer engineering student who wants to learn more about computing. I enjoy gaming a lot, and I'm currently exploring modern web development.
+
+[💻 GitHub](https://github.com/cnaresr) &nbsp;·&nbsp; [✉️ Email](mailto:cezar.nares@gmail.com)
 
 </div>
 
@@ -12,19 +20,20 @@
 
 </div>
 
-## 🌈 A little about me
+---
 
-I'm a computer engineering student that want to learn a lot about computing. 
+## 👋 Tentang saya
 
-- 😄 I like gaming, like A LOT gaming. also a lazy person, just fun fact u know
-- 💬 Ask me about **Database**
-- 🌱 Currently learning **Astro, React**
+- 🎓 I'm a computer engineering student learning about computing and software development.
+- 😄 I like gaming — a lot. I can be a little lazy sometimes, too; just a fun fact.
+- 💬 Ask me about **databases**.
+- 🌱 Currently learning **Astro** and **React**.
 
-## ⚡ My Toolbox
+## 🧰 My toolbox
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=laravel,py,vite,html,css,tailwind,postgres,mysql,flutter)
+![Skills: Laravel, Python, Vite, HTML, CSS, Tailwind CSS, PostgreSQL, MySQL, Flutter](https://skillicons.dev/icons?i=laravel,py,vite,html,css,tailwind,postgres,mysql,flutter)
 
 </div>
 
@@ -35,17 +44,3 @@ I'm a computer engineering student that want to learn a lot about computing.
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cezar.nares@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cnaresr)
 
 </div>
-<!--
-**cnaresr/cnaresr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
