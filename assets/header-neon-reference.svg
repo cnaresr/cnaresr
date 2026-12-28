@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img" aria-labelledby="title desc">
+  <title id="title">Neon profile banner</title>
+  <desc id="desc">A dark purple and cyan developer profile banner with a glowing grid, orbiting accent, and editable name and role.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0c18"/><stop offset=".58" stop-color="#17102c"/><stop offset="1" stop-color="#071b2c"/></linearGradient>
+    <radialGradient id="violet"><stop stop-color="#cb43ff" stop-opacity=".55"/><stop offset="1" stop-color="#cb43ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyan"><stop stop-color="#31d9ff" stop-opacity=".25"/><stop offset="1" stop-color="#31d9ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#49e9f5"/><stop offset=".5" stop-color="#d14eff"/><stop offset="1" stop-color="#ff63b7"/></linearGradient>
+  </defs>
+  <rect width="1100" height="320" rx="22" fill="url(#bg)"/>
+  <ellipse cx="230" cy="75" rx="270" ry="170" fill="url(#violet)"/>
+  <ellipse cx="910" cy="230" rx="300" ry="190" fill="url(#cyan)"/>
+  <g opacity=".24" stroke="#9e5bff" stroke-width="1">
+    <path d="M0 245H1100M0 265H1100M0 285H1100M0 305H1100"/>
+    <path d="M160 320 410 230M320 320 500 230M480 320 590 230M640 320 680 230M800 320 770 230M960 320 860 230"/>
+  </g>
+  <path d="M54 236H1046" stroke="#44305c"/>
+  <path d="M54 236H338" stroke="url(#accent)" stroke-width="2"><animate attributeName="x1" values="54;760;54" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="338;1046;338" dur="11s" repeatCount="indefinite"/></path>
+  <text x="62" y="60" fill="#bcb4d4" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="4">COMPUTER ENGINEERING  /  ALWAYS LEARNING</text>
+  <text x="58" y="139" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700">CEZAR NARESWARA RESPATI</text>
+  <text x="62" y="178" fill="#d9c9ff" font-family="Segoe UI,Arial,sans-serif" font-size="22">COMPUTER ENGINEERING STUDENT · CURIOUS BUILDER</text>
+  <text x="62" y="210" fill="#9ba4c5" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2">DATABASES   /   ASTRO + REACT   /   GAMING</text>
+  <g fill="none" stroke="#d34cff" stroke-opacity=".58"><ellipse cx="900" cy="132" rx="102" ry="42" transform="rotate(-22 900 132)"/><ellipse cx="900" cy="132" rx="73" ry="31" transform="rotate(28 900 132)"/></g>
+  <circle r="5" fill="#54e8ff"><animateMotion dur="8s" repeatCount="indefinite" path="M798 132 C820 78 980 78 1002 132 C980 186 820 186 798 132"/></circle>
+  <circle cx="900" cy="132" r="7" fill="#f7d2ff"><animate attributeName="opacity" values=".65;1;.65" dur="3s" repeatCount="indefinite"/></circle>
+  <g fill="#d9b6ff"><circle cx="755" cy="66" r="2"/><circle cx="1026" cy="78" r="2"/><circle cx="824" cy="204" r="2"/><circle cx="1000" cy="202" r="1.5"/></g>
+  <text x="62" y="278" fill="#7f8cae" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">SELECTED WORK  ·  OPEN SOURCE  ·  ALWAYS LEARNING</text>
+</svg>
