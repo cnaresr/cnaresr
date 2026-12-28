@@ -1,51 +1,43 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40px" />
-
-# Hey, I'm Cezar Nareswara Respati! 🎉
-
+  <img src="assets/header-profile-skill.svg" width="100%" alt="Animated header: [NAMA], [PERAN]" />
 </div>
 
 <div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
+  <h1>Halo, saya [NAMA] 👋</h1>
+  <p><strong>[Peran atau fokus utama]</strong> · [Kota, Negara]</p>
+  <p>Saya membangun [jenis produk/sistem] yang membantu [siapa] melakukan [hasil].</p>
 </div>
 
-## 🌈 A little about me
+<p align="center">
+  <a href="[URL_PORTOFOLIO]">Portfolio</a> ·
+  <a href="[URL_LINKEDIN]">LinkedIn</a> ·
+  <a href="mailto:[EMAIL]">Email</a>
+</p>
 
-I'm a computer engineering student that want to learn a lot about computing. 
+---
 
-- 😄 I like gaming, like A LOT gaming. also a lazy person, just fun fact u know
-- 💬 Ask me about **Database**
-- 🌱 Currently learning **Astro, React**
+### Tentang saya
 
-## ⚡ My Toolbox
+- Saat ini: **[proyek atau pekerjaan yang sedang dikerjakan]**
+- Fokus: **[bidang 1]**, **[bidang 2]**, dan **[bidang 3]**
+- Saya suka mengubah masalah **[jenis masalah]** menjadi pengalaman yang sederhana dan terukur.
+- Terbuka untuk: **[kolaborasi/jenis kesempatan]**
+
+### Toolbox
+
+`[Bahasa]` · `[Framework]` · `[Database]` · `[Cloud/Tooling]`
+
+### Pilihan karya
+
+| Proyek | Peran saya | Hasil |
+| --- | --- | --- |
+| [Nama proyek 1](URL_REPO_1) | [Kontribusi spesifik] | [Dampak yang bisa diverifikasi] |
+| [Nama proyek 2](URL_REPO_2) | [Kontribusi spesifik] | [Dampak yang bisa diverifikasi] |
+
+### Sekarang
+
+Saya sedang mendalami **[topik belajar]**. Kalau Anda juga mengerjakan **[topik relevan]**, [hubungi saya](mailto:[EMAIL]).
 
 <div align="center">
-
-![Skills](https://skillicons.dev/icons?i=laravel,py,vite,html,css,tailwind,postgres,mysql,flutter)
-
+  <sub>Dirancang agar mudah dipindai; detail dan tautan di atas siap diganti dengan data nyata.</sub>
 </div>
-
-## 👇 Let's vibe
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cezar.nares@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cnaresr)
-
-</div>
-<!--
-**cnaresr/cnaresr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
