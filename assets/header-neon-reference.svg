@@ -16,10 +16,10 @@
   </g>
   <path d="M54 236H1046" stroke="#44305c"/>
   <path d="M54 236H338" stroke="url(#accent)" stroke-width="2"><animate attributeName="x1" values="54;760;54" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="338;1046;338" dur="11s" repeatCount="indefinite"/></path>
-  <text x="62" y="60" fill="#bcb4d4" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="4">COMPUTER ENGINEERING  /  ALWAYS LEARNING</text>
+  <text x="62" y="60" fill="#bcb4d4" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="4">DEV PROFILE  /  [FOCUS]</text>
   <text x="58" y="139" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700">CEZAR NARESWARA RESPATI</text>
-  <text x="62" y="178" fill="#d9c9ff" font-family="Segoe UI,Arial,sans-serif" font-size="22">COMPUTER ENGINEERING STUDENT · CURIOUS BUILDER</text>
-  <text x="62" y="210" fill="#9ba4c5" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2">DATABASES   /   ASTRO + REACT   /   GAMING</text>
+  <text x="62" y="178" fill="#d9c9ff" font-family="Segoe UI,Arial,sans-serif" font-size="22">[PERAN] · [SATU KALIMAT TENTANG YANG ANDA BANGUN]</text>
+  <text x="62" y="210" fill="#9ba4c5" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2">[TEKNOLOGI UTAMA]   /   [AREA KEAHLIAN]   /   [LOKASI OPSIONAL]</text>
   <g fill="none" stroke="#d34cff" stroke-opacity=".58"><ellipse cx="900" cy="132" rx="102" ry="42" transform="rotate(-22 900 132)"/><ellipse cx="900" cy="132" rx="73" ry="31" transform="rotate(28 900 132)"/></g>
   <circle r="5" fill="#54e8ff"><animateMotion dur="8s" repeatCount="indefinite" path="M798 132 C820 78 980 78 1002 132 C980 186 820 186 798 132"/></circle>
   <circle cx="900" cy="132" r="7" fill="#f7d2ff"><animate attributeName="opacity" values=".65;1;.65" dur="3s" repeatCount="indefinite"/></circle>

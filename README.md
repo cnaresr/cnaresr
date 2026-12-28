@@ -1,22 +1,15 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40" alt="Waving hand" />
-  <img src="assets/header-neon-reference.svg" width="100%" alt="Banner neon ungu dan cyan untuk Cezar Nareswara Respati, mahasiswa teknik komputer" />
+  <img src="assets/header-neon-reference.svg" width="100%" alt="Banner neon ungu dan cyan untuk Cezar Nareswara Respati" />
 </div>
 
 <div align="center">
 
 ### Cezar Nareswara Respati <sub>@cnaresr</sub>
-**Computer Engineering Student · Lifelong Learner**
+**[Peran utama] · [Bidang fokus]**
 
-I'm a computer engineering student who wants to learn more about computing. I enjoy gaming a lot, and I'm currently exploring modern web development.
+Saya membuat **[jenis produk/sistem]** untuk membantu **[audiens]** menyelesaikan **[masalah]**.
 
 [💻 GitHub](https://github.com/cnaresr) &nbsp;·&nbsp; [✉️ Email](mailto:cezar.nares@gmail.com)
-
-</div>
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 </div>
 
@@ -24,23 +17,31 @@ I'm a computer engineering student who wants to learn more about computing. I en
 
 ## 👋 Tentang saya
 
-- 🎓 I'm a computer engineering student learning about computing and software development.
-- 😄 I like gaming — a lot. I can be a little lazy sometimes, too; just a fun fact.
-- 💬 Ask me about **databases**.
-- 🌱 Currently learning **Astro** and **React**.
+- 🧭 **Fokus:** [bidang atau masalah yang paling sering Anda kerjakan]
+- 🛠️ **Sedang membangun:** [proyek/produk aktif dan tujuannya]
+- 🌱 **Sedang belajar:** [topik yang sedang dipelajari]
+- 🤝 **Terbuka untuk:** [kolaborasi atau kesempatan yang dicari]
 
-## 🧰 My toolbox
+## ✨ Proyek pilihan
 
-<div align="center">
+| Proyek | Ringkasan | Peran / hasil |
+| --- | --- | --- |
+| [Nama proyek 1](URL_REPO_1) | [Masalah yang diselesaikan dan untuk siapa] | [Kontribusi Anda; hasil yang bisa dibuktikan] |
+| [Nama proyek 2](URL_REPO_2) | [Fungsi utama atau demo singkat] | [Kontribusi Anda; hasil yang bisa dibuktikan] |
+| [Nama proyek 3](URL_REPO_3) | [Alasan proyek ini menarik atau relevan] | [Kontribusi Anda; hasil yang bisa dibuktikan] |
 
-![Skills: Laravel, Python, Vite, HTML, CSS, Tailwind CSS, PostgreSQL, MySQL, Flutter](https://skillicons.dev/icons?i=laravel,py,vite,html,css,tailwind,postgres,mysql,flutter)
+## 🧰 Toolbox
 
-</div>
+**Build** · `[Bahasa]` `[Framework]` `[API]`<br />
+**Data** · `[Database]` `[Analytics]`<br />
+**Ship** · `[Testing]` `[Cloud/Deployment]` `[Tooling]`
 
-## 👇 Let's vibe
+## 📊 Snapshot
 
-<div align="center">
+| Kontribusi publik | Proyek unggulan | Fokus sekarang |
+| --- | --- | --- |
+| [isi angka yang bisa diverifikasi] | [nama repo] | [topik/proyek] |
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cezar.nares@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cnaresr)
+## 📬 Mari terhubung
 
-</div>
+[Email](mailto:cezar.nares@gmail.com) · [GitHub](https://github.com/cnaresr)
