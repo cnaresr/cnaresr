@@ -1,47 +1,51 @@
 <div align="center">
-  <img src="assets/header-neon-reference.svg" width="100%" alt="Banner neon ungu dan cyan untuk Cezar Nareswara Respati" />
+
+<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40px" />
+
+# Hey, I'm Cezar Nareswara Respati! 🎉
+
 </div>
 
 <div align="center">
 
-### Cezar Nareswara Respati <sub>@cnaresr</sub>
-**[Peran utama] · [Bidang fokus]**
-
-Saya membuat **[jenis produk/sistem]** untuk membantu **[audiens]** menyelesaikan **[masalah]**.
-
-[💻 GitHub](https://github.com/cnaresr) &nbsp;·&nbsp; [✉️ Email](mailto:cezar.nares@gmail.com)
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 </div>
 
----
+## 🌈 A little about me
 
-## 👋 Tentang saya
+I'm a computer engineering student that want to learn a lot about computing. 
 
-- 🧭 **Fokus:** [bidang atau masalah yang paling sering Anda kerjakan]
-- 🛠️ **Sedang membangun:** [proyek/produk aktif dan tujuannya]
-- 🌱 **Sedang belajar:** [topik yang sedang dipelajari]
-- 🤝 **Terbuka untuk:** [kolaborasi atau kesempatan yang dicari]
+- 😄 I like gaming, like A LOT gaming. also a lazy person, just fun fact u know
+- 💬 Ask me about **Database**
+- 🌱 Currently learning **Astro, React**
 
-## ✨ Proyek pilihan
+## ⚡ My Toolbox
 
-| Proyek | Ringkasan | Peran / hasil |
-| --- | --- | --- |
-| [Nama proyek 1](URL_REPO_1) | [Masalah yang diselesaikan dan untuk siapa] | [Kontribusi Anda; hasil yang bisa dibuktikan] |
-| [Nama proyek 2](URL_REPO_2) | [Fungsi utama atau demo singkat] | [Kontribusi Anda; hasil yang bisa dibuktikan] |
-| [Nama proyek 3](URL_REPO_3) | [Alasan proyek ini menarik atau relevan] | [Kontribusi Anda; hasil yang bisa dibuktikan] |
+<div align="center">
 
-## 🧰 Toolbox
+![Skills](https://skillicons.dev/icons?i=laravel,py,vite,html,css,tailwind,postgres,mysql,flutter)
 
-**Build** · `[Bahasa]` `[Framework]` `[API]`<br />
-**Data** · `[Database]` `[Analytics]`<br />
-**Ship** · `[Testing]` `[Cloud/Deployment]` `[Tooling]`
+</div>
 
-## 📊 Snapshot
+## 👇 Let's vibe
 
-| Kontribusi publik | Proyek unggulan | Fokus sekarang |
-| --- | --- | --- |
-| [isi angka yang bisa diverifikasi] | [nama repo] | [topik/proyek] |
+<div align="center">
 
-## 📬 Mari terhubung
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cezar.nares@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cnaresr)
 
-[Email](mailto:cezar.nares@gmail.com) · [GitHub](https://github.com/cnaresr)
+</div>
+<!--
+**cnaresr/cnaresr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
