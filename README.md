@@ -1,43 +1,46 @@
 <div align="center">
-  <img src="assets/header-profile-skill.svg" width="100%" alt="Animated header: [NAMA], [PERAN]" />
+  <img src="assets/header-aqua.svg" width="100%" alt="Aqua Launch inspired animated profile header for [NAMA]" />
 </div>
 
 <div align="center">
-  <h1>Halo, saya [NAMA] 👋</h1>
-  <p><strong>[Peran atau fokus utama]</strong> · [Kota, Negara]</p>
-  <p>Saya membangun [jenis produk/sistem] yang membantu [siapa] melakukan [hasil].</p>
+
+# [NAMA] <sup>/[HANDLE]</sup>
+
+**[Peran]** &nbsp;·&nbsp; [spesialisasi utama] &nbsp;·&nbsp; [lokasi / zona waktu]
+
+Saya merancang dan membangun **[produk/sistem]** dengan perhatian pada **[kualitas 1]** dan **[kualitas 2]**.
+
+[Portfolio](URL_PORTOFOLIO) &nbsp; / &nbsp; [GitHub](URL_GITHUB) &nbsp; / &nbsp; [Email](mailto:EMAIL)
+
 </div>
 
-<p align="center">
-  <a href="[URL_PORTOFOLIO]">Portfolio</a> ·
-  <a href="[URL_LINKEDIN]">LinkedIn</a> ·
-  <a href="mailto:[EMAIL]">Email</a>
-</p>
+## Fokus saat ini
 
----
-
-### Tentang saya
-
-- Saat ini: **[proyek atau pekerjaan yang sedang dikerjakan]**
-- Fokus: **[bidang 1]**, **[bidang 2]**, dan **[bidang 3]**
-- Saya suka mengubah masalah **[jenis masalah]** menjadi pengalaman yang sederhana dan terukur.
-- Terbuka untuk: **[kolaborasi/jenis kesempatan]**
-
-### Toolbox
-
-`[Bahasa]` · `[Framework]` · `[Database]` · `[Cloud/Tooling]`
-
-### Pilihan karya
-
-| Proyek | Peran saya | Hasil |
+| Sedang membangun | Sedang belajar | Senang berkolaborasi pada |
 | --- | --- | --- |
-| [Nama proyek 1](URL_REPO_1) | [Kontribusi spesifik] | [Dampak yang bisa diverifikasi] |
-| [Nama proyek 2](URL_REPO_2) | [Kontribusi spesifik] | [Dampak yang bisa diverifikasi] |
+| [proyek sekarang] | [topik belajar] | [jenis masalah / tim] |
 
-### Sekarang
+## Proyek terpilih
 
-Saya sedang mendalami **[topik belajar]**. Kalau Anda juga mengerjakan **[topik relevan]**, [hubungi saya](mailto:[EMAIL]).
+### [Nama proyek 1](URL_REPO_1)
+**[Deskripsi satu baris: siapa yang dibantu dan bagaimana].** Saya menangani [kontribusi Anda]. Hasil: [metrik atau bukti yang bisa dicek].
 
-<div align="center">
-  <sub>Dirancang agar mudah dipindai; detail dan tautan di atas siap diganti dengan data nyata.</sub>
-</div>
+### [Nama proyek 2](URL_REPO_2)
+**[Deskripsi satu baris].** Dibangun dengan `[stack relevan]`; fokus saya pada [kontribusi].
+
+## Stack
+
+`[LANG]` &nbsp; `[FRAMEWORK]` &nbsp; `[DATA]` &nbsp; `[INFRA]` &nbsp; `[DESIGN TOOL]`
+
+## Catatan
+
+<details>
+<summary>Prinsip kerja yang saya pegang</summary>
+
+- Mulai dari kebutuhan pengguna dan bukti.
+- Buat solusi yang jelas untuk dirawat.
+- Tulis keputusan penting supaya tim bisa bergerak bersama.
+
+</details>
+
+<div align="center"><sub>Motion dibuat sebagai aksen kecil; informasi inti tetap terbaca tanpa animasi.</sub></div>
