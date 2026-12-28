@@ -1,46 +1,38 @@
 <div align="center">
-  <img src="assets/header-aqua.svg" width="100%" alt="Aqua Launch inspired animated profile header for [NAMA]" />
+  <img src="assets/header-ryme-editorial.svg" width="100%" alt="Editorial animated banner: [NAMA], [PERAN]" />
 </div>
 
 <div align="center">
 
-# [NAMA] <sup>/[HANDLE]</sup>
+## [NAMA]
+### [Peran utama] — [fokus dampak]
 
-**[Peran]** &nbsp;·&nbsp; [spesialisasi utama] &nbsp;·&nbsp; [lokasi / zona waktu]
+Saya membantu [audiens] menyelesaikan [masalah] melalui [cara/keahlian].
 
-Saya merancang dan membangun **[produk/sistem]** dengan perhatian pada **[kualitas 1]** dan **[kualitas 2]**.
+**[Spesialisasi A]** &nbsp; / &nbsp; **[Spesialisasi B]** &nbsp; / &nbsp; **[Spesialisasi C]**
 
-[Portfolio](URL_PORTOFOLIO) &nbsp; / &nbsp; [GitHub](URL_GITHUB) &nbsp; / &nbsp; [Email](mailto:EMAIL)
+[EMAIL](mailto:EMAIL) &nbsp;·&nbsp; [LINKEDIN](URL_LINKEDIN) &nbsp;·&nbsp; [PORTFOLIO](URL_PORTOFOLIO)
 
 </div>
 
-## Fokus saat ini
+---
 
-| Sedang membangun | Sedang belajar | Senang berkolaborasi pada |
-| --- | --- | --- |
-| [proyek sekarang] | [topik belajar] | [jenis masalah / tim] |
+### Yang saya kerjakan
 
-## Proyek terpilih
+Saya paling berguna ketika **[tantangan yang Anda kuasai]**. Pendekatan saya menggabungkan **[keahlian teknis]** dengan **[keahlian produk/desain/kolaborasi]**.
 
-### [Nama proyek 1](URL_REPO_1)
-**[Deskripsi satu baris: siapa yang dibantu dan bagaimana].** Saya menangani [kontribusi Anda]. Hasil: [metrik atau bukti yang bisa dicek].
+### Karya yang mewakili saya
 
-### [Nama proyek 2](URL_REPO_2)
-**[Deskripsi satu baris].** Dibangun dengan `[stack relevan]`; fokus saya pada [kontribusi].
+1. **[Proyek unggulan](URL_REPO_1)** — [masalah → solusi → hasil, satu atau dua kalimat].
+2. **[Proyek kedua](URL_REPO_2)** — [kontribusi Anda dan bukti dampaknya].
+3. **[Tulisan/demo](URL_LAINNYA)** — [apa yang akan dipelajari pengunjung].
 
-## Stack
+### Peralatan harian
 
-`[LANG]` &nbsp; `[FRAMEWORK]` &nbsp; `[DATA]` &nbsp; `[INFRA]` &nbsp; `[DESIGN TOOL]`
+`[Bahasa]` · `[Framework]` · `[Database]` · `[Testing]` · `[Deployment]`
 
-## Catatan
+### Saat ini
 
-<details>
-<summary>Prinsip kerja yang saya pegang</summary>
+Belajar **[topik]**, mengeksplorasi **[ide]**, dan mencari rekan untuk **[jenis kolaborasi]**.
 
-- Mulai dari kebutuhan pengguna dan bukti.
-- Buat solusi yang jelas untuk dirawat.
-- Tulis keputusan penting supaya tim bisa bergerak bersama.
-
-</details>
-
-<div align="center"><sub>Motion dibuat sebagai aksen kecil; informasi inti tetap terbaca tanpa animasi.</sub></div>
+<div align="center"><sub>Lebih banyak konteks, lebih sedikit dekorasi. Terima kasih sudah mampir.</sub></div>
